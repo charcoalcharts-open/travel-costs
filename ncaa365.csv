@@ -1,4 +1,74 @@
 team,color,color2,id,date,sport,j
+Arizona,cc0033,003366,401856873,2026-11-29,football,1
+Auburn,002b5c,f26522,401856757,2026-11-29,football,1
+Houston,c8102e,ffffff,401856874,2026-11-29,football,1
+Indiana,970310,ffffff,401858538,2026-11-29,football,1
+Louisville,c9001f,ffffff,401920536,2026-11-29,basketball,2
+Tennessee,ff8200,ffffff,401856765,2026-11-29,football,1
+Washington,33006f,e8d3a2,401858541,2026-11-29,football,1
+BYU,0047ba,002e5d,401856876,2026-11-28,football,1
+Creighton,005ca9,6cadde,401920544,2026-11-28,basketball,2
+Georgia,ba0c2f,2c2a29,401856760,2026-11-28,football,1
+Houston,c8102e,ffffff,401925703,2026-11-28,basketball,2
+Kentucky,0033a0,ffffff,401856761,2026-11-28,football,1
+Louisville,c9001f,ffffff,401920534,2026-11-28,basketball,2
+Miami,f47423,035131,401858311,2026-11-28,football,1
+Miami,f47423,035131,401920543,2026-11-28,basketball,2
+Notre Dame,062340,c99700,401858314,2026-11-28,football,1
+Ohio State,ba0c2f,a8adb4,401858540,2026-11-28,football,1
+Oklahoma,990000,ffffff,401856763,2026-11-28,football,1
+Texas,af5c37,ffffff,401856756,2026-11-28,football,1
+Texas Tech,da291c,000000,401920535,2026-11-28,basketball,2
+USC,9d2235,ffc72c,401858543,2026-11-28,football,1
+Utah,be0000,ffffff,401856880,2026-11-28,football,1
+Wake Forest,ceb888,2c2a29,401858312,2026-11-28,football,1
+Alabama,9e1b32,ffffff,401920539,2026-11-27,basketball,2
+Florida,0021a5,fa4616,401856759,2026-11-27,football,1
+Gonzaga,041e42,c8102e,401920540,2026-11-27,basketball,2
+Illinois,ff5f05,13294b,401913531,2026-11-27,basketball,2
+Indiana,970310,ffffff,401911030,2026-11-27,basketball,2
+Iowa,231f20,fcd116,401858536,2026-11-27,football,1
+Kansas,0051ba,e8000d,401909789,2026-11-27,basketball,2
+LSU,461d76,fdd023,401918972,2026-11-27,basketball,2
+Louisville,c9001f,ffffff,401920530,2026-11-27,basketball,2
+Memphis,004991,8e908f,401929288,2026-11-27,basketball,2
+Ole Miss,13294b,cf142b,401856762,2026-11-27,football,1
+St John's,d10000,101010,401920533,2026-11-27,basketball,2
+Texas,af5c37,ffffff,401921718,2026-11-27,basketball,2
+Texas Tech,da291c,000000,401856879,2026-11-27,football,1
+Texas Tech,da291c,000000,401920531,2026-11-27,basketball,2
+UCLA,2774ae,f2a900,401921717,2026-11-27,basketball,2
+Vanderbilt,000000,cfae70,401921827,2026-11-27,basketball,2
+Virginia,232d4b,f84c1e,401920429,2026-11-27,basketball,2
+Duke,00539b,ffffff,401909568,2026-11-26,basketball,2
+Memphis,004991,8e908f,401917182,2026-11-26,basketball,2
+Miami,f47423,035131,401920537,2026-11-26,basketball,2
+Michigan St,173f35,ffffff,401925757,2026-11-26,basketball,2
+Saint Mary's,d80024,003057,401917547,2026-11-26,basketball,2
+Tennessee,ff8200,ffffff,401920529,2026-11-26,basketball,2
+Texas,af5c37,ffffff,401906869,2026-11-26,basketball,2
+Utah State,0f2439,ffffff,401921673,2026-11-26,basketball,2
+Arizona,cc0033,003366,401921715,2026-11-25,basketball,2
+BYU,0047ba,002e5d,401921716,2026-11-25,basketball,2
+Baylor,154734,ffb81c,401906762,2026-11-25,basketball,2
+Florida,0021a5,fa4616,401906774,2026-11-25,basketball,2
+Gonzaga,041e42,c8102e,401909800,2026-11-25,basketball,2
+Indiana,970310,ffffff,401916291,2026-11-25,basketball,2
+LSU,461d76,fdd023,401921669,2026-11-25,basketball,2
+Louisville,c9001f,ffffff,401915942,2026-11-25,basketball,2
+Nebraska,e31937,ffffff,401926065,2026-11-25,basketball,2
+St John's,d10000,101010,401915943,2026-11-25,basketball,2
+USC,9d2235,ffc72c,401921670,2026-11-25,basketball,2
+Vanderbilt,000000,cfae70,401916319,2026-11-25,basketball,2
+Virginia,232d4b,f84c1e,401920428,2026-11-25,basketball,2
+Arizona,cc0033,003366,401909743,2026-11-24,basketball,2
+Arizona,cc0033,003366,401921710,2026-11-24,basketball,2
+Illinois,ff5f05,13294b,401913530,2026-11-24,basketball,2
+Kansas,0051ba,e8000d,401909788,2026-11-24,basketball,2
+Ole Miss,13294b,cf142b,401921709,2026-11-24,basketball,2
+TCU,4d1979,ffffff,401915941,2026-11-24,basketball,2
+Tennessee,ff8200,ffffff,401906853,2026-11-24,basketball,2
+BYU,0047ba,002e5d,401921708,2026-11-23,basketball,2
 Arizona,cc0033,003366,401856865,2026-11-22,football,1
 Duke,00539b,ffffff,401909567,2026-11-22,basketball,2
 Georgia,ba0c2f,2c2a29,401856753,2026-11-22,football,1
@@ -2232,75 +2302,3 @@ Oregon,00934b,fff41b,401752917,2025-11-29,football,1
 Texas,af5c37,ffffff,401752792,2025-11-29,football,1
 Texas Tech,da291c,000000,401756968,2025-11-29,football,1
 Vanderbilt,000000,cfae70,401752791,2025-11-29,football,1
-Duke,00539b,ffffff,401817234,2025-11-28,basketball,2
-Florida,0021a5,fa4616,401831223,2025-11-28,basketball,2
-Georgia,ba0c2f,2c2a29,401752786,2025-11-28,football,1
-Ole Miss,13294b,cf142b,401752788,2025-11-28,football,1
-Purdue,ceb888,000000,401822359,2025-11-28,basketball,2
-UConn,0c2340,a2aaad,401811096,2025-11-28,basketball,2
-Utah,be0000,ffffff,401756964,2025-11-28,football,1
-Vanderbilt,000000,cfae70,401830879,2025-11-28,basketball,2
-Alabama,9e1b32,ffffff,401831220,2025-11-27,basketball,2
-Auburn,002b5c,f26522,401831218,2025-11-27,basketball,2
-BYU,0047ba,002e5d,401809419,2025-11-27,basketball,2
-Kansas,0051ba,e8000d,401831215,2025-11-27,basketball,2
-Kentucky,0033a0,ffffff,401826832,2025-11-27,basketball,2
-Louisville,c9001f,ffffff,401817245,2025-11-27,basketball,2
-Michigan,00274c,ffcb05,401831214,2025-11-27,basketball,2
-Michigan St,173f35,ffffff,401817267,2025-11-27,basketball,2
-TCU,4d1979,ffffff,401809047,2025-11-27,basketball,2
-Texas,af5c37,ffffff,401831202,2025-11-27,basketball,2
-Vanderbilt,000000,cfae70,401830752,2025-11-27,basketball,2
-Alabama,9e1b32,ffffff,401812264,2025-11-26,basketball,2
-California,041e42,ffc72c,401813762,2025-11-26,basketball,2
-Gonzaga,041e42,c8102e,401824033,2025-11-26,basketball,2
-Houston,c8102e,ffffff,401831217,2025-11-26,basketball,2
-Indiana,970310,ffffff,401819892,2025-11-26,basketball,2
-Iowa State,ae192d,ffc72a,401831216,2025-11-26,basketball,2
-Michigan,00274c,ffcb05,401823479,2025-11-26,basketball,2
-Texas Tech,da291c,000000,401808897,2025-11-26,basketball,2
-Vanderbilt,000000,cfae70,401823362,2025-11-26,basketball,2
-Arizona,cc0033,003366,401826740,2025-11-25,basketball,2
-Auburn,002b5c,f26522,401823478,2025-11-25,basketball,2
-Gonzaga,041e42,c8102e,401812263,2025-11-25,basketball,2
-Illinois,ff5f05,13294b,401827181,2025-11-25,basketball,2
-Iowa State,ae192d,ffc72a,401819875,2025-11-25,basketball,2
-Louisville,c9001f,ffffff,401817244,2025-11-25,basketball,2
-Michigan,00274c,ffcb05,401823764,2025-11-25,basketball,2
-Michigan St,173f35,ffffff,401820810,2025-11-25,basketball,2
-NC State,cc0000,ffffff,401831198,2025-11-25,basketball,2
-North Carolina,7bafd4,13294b,401817198,2025-11-25,basketball,2
-St John's,d10000,101010,401819827,2025-11-25,basketball,2
-Tennessee,ff8200,ffffff,401824812,2025-11-25,basketball,2
-Houston,c8102e,ffffff,401817481,2025-11-24,basketball,2
-Iowa State,ae192d,ffc72a,401819874,2025-11-24,basketball,2
-Seton Hall,0857b1,8a8d8f,401817256,2025-11-24,basketball,2
-Tennessee,ff8200,ffffff,401827435,2025-11-24,basketball,2
-Arizona St,ffc627,8c1d40,401756956,2025-11-23,football,1
-BYU,0047ba,002e5d,401756955,2025-11-23,football,1
-Duke,00539b,ffffff,401817233,2025-11-23,basketball,2
-Pitt,003594,ffb81c,401754601,2025-11-23,football,1
-Tennessee,ff8200,ffffff,401752775,2025-11-23,football,1
-UConn,0c2340,a2aaad,401812790,2025-11-23,basketball,2
-Wisconsin,a00000,ffffff,401752915,2025-11-23,football,1
-Alabama,9e1b32,ffffff,401752773,2025-11-22,football,1
-Arkansas,a32136,ffffff,401826788,2025-11-22,basketball,2
-Duke,00539b,ffffff,401813377,2025-11-22,basketball,2
-Florida,0021a5,fa4616,401827489,2025-11-22,basketball,2
-Georgia,ba0c2f,2c2a29,401752776,2025-11-22,football,1
-Illinois,ff5f05,13294b,401812356,2025-11-22,basketball,2
-Kentucky,0033a0,ffffff,401820187,2025-11-22,basketball,2
-Miami,f47423,035131,401754603,2025-11-22,football,1
-Michigan,00274c,ffcb05,401752914,2025-11-22,football,1
-Notre Dame,062340,c99700,401754604,2025-11-22,football,1
-Ohio State,ba0c2f,a8adb4,401752912,2025-11-22,football,1
-Oklahoma,990000,ffffff,401752778,2025-11-22,football,1
-Oregon,00934b,fff41b,401752911,2025-11-22,football,1
-Purdue,ceb888,000000,401823637,2025-11-22,basketball,2
-TCU,4d1979,ffffff,401756957,2025-11-22,football,1
-Texas,af5c37,ffffff,401752780,2025-11-22,football,1
-Texas A&M,500000,ffffff,401752781,2025-11-22,football,1
-Tulane,006747,418fde,401762515,2025-11-22,football,1
-UCLA,2774ae,f2a900,401813761,2025-11-22,basketball,2
-Utah,be0000,ffffff,401756960,2025-11-22,football,1
-Vanderbilt,000000,cfae70,401752782,2025-11-22,football,1
