@@ -1,4 +1,34 @@
 team,color,color2,id,date,sport,j
+Nebraska,e31937,ffffff,401921690,2026-12-13,basketball,2
+UConn,0c2340,a2aaad,401909792,2026-12-13,basketball,2
+Utah State,0f2439,ffffff,401925714,2026-12-13,basketball,2
+Alabama,9e1b32,ffffff,401906765,2026-12-12,basketball,2
+Arizona,cc0033,003366,401909746,2026-12-12,basketball,2
+BYU,0047ba,002e5d,401920162,2026-12-12,basketball,2
+Florida,0021a5,fa4616,401920313,2026-12-12,basketball,2
+Illinois,ff5f05,13294b,401921888,2026-12-12,basketball,2
+Indiana,970310,ffffff,401916293,2026-12-12,basketball,2
+Kentucky,0033a0,ffffff,401918952,2026-12-12,basketball,2
+Michigan St,173f35,ffffff,401924813,2026-12-12,basketball,2
+Ole Miss,13294b,cf142b,401917986,2026-12-12,basketball,2
+Purdue,ceb888,000000,401906856,2026-12-12,basketball,2
+Texas,af5c37,ffffff,401906872,2026-12-12,basketball,2
+Vanderbilt,000000,cfae70,401917908,2026-12-12,basketball,2
+Michigan St,173f35,ffffff,401921886,2026-12-10,basketball,2
+Utah State,0f2439,ffffff,401921743,2026-12-10,basketball,2
+Duke,00539b,ffffff,401906786,2026-12-09,basketball,2
+Illinois,ff5f05,13294b,401921883,2026-12-09,basketball,2
+Nebraska,e31937,ffffff,401921884,2026-12-09,basketball,2
+Texas,af5c37,ffffff,401906871,2026-12-09,basketball,2
+Texas Tech,da291c,000000,401921135,2026-12-09,basketball,2
+UConn,0c2340,a2aaad,401920688,2026-12-09,basketball,2
+USC,9d2235,ffc72c,401917563,2026-12-09,basketball,2
+Virginia,232d4b,f84c1e,401920431,2026-12-09,basketball,2
+West Virginia,eaaa00,002855,401909712,2026-12-09,basketball,2
+Houston,c8102e,ffffff,401906764,2026-12-08,basketball,2
+Indiana,970310,ffffff,401921882,2026-12-08,basketball,2
+Ole Miss,13294b,cf142b,401918458,2026-12-08,basketball,2
+St John's,d10000,101010,401920684,2026-12-08,basketball,2
 Indiana,970310,ffffff,401869534,2026-12-06,football,1
 UCLA,2774ae,f2a900,401926138,2026-12-06,basketball,2
 BYU,0047ba,002e5d,401920738,2026-12-05,basketball,2
@@ -2273,35 +2303,3 @@ Purdue,ceb888,000000,401823028,2025-12-13,basketball,2
 St John's,d10000,101010,401824309,2025-12-13,basketball,2
 UConn,0c2340,a2aaad,401812794,2025-12-13,basketball,2
 Vanderbilt,000000,cfae70,401824940,2025-12-13,basketball,2
-Iowa State,ae192d,ffc72a,401819878,2025-12-12,basketball,2
-Houston,c8102e,ffffff,401824814,2025-12-11,basketball,2
-Nebraska,e31937,ffffff,401825405,2025-12-11,basketball,2
-Purdue,ceb888,000000,401825406,2025-12-11,basketball,2
-Illinois,ff5f05,13294b,401825404,2025-12-10,basketball,2
-UConn,0c2340,a2aaad,401812793,2025-12-10,basketball,2
-Virginia,232d4b,f84c1e,401817513,2025-12-10,basketball,2
-BYU,0047ba,002e5d,401812923,2025-12-09,basketball,2
-Michigan,00274c,ffcb05,401823566,2025-12-09,basketball,2
-Gonzaga,041e42,c8102e,401823448,2025-12-08,basketball,2
-Alabama,9e1b32,ffffff,401812265,2025-12-07,basketball,2
-Arizona,cc0033,003366,401823480,2025-12-07,basketball,2
-Duke,00539b,ffffff,401777328,2025-12-07,football,1
-Houston,c8102e,ffffff,401824813,2025-12-07,basketball,2
-Illinois,ff5f05,13294b,401811099,2025-12-07,basketball,2
-Indiana,970310,ffffff,401777353,2025-12-07,football,1
-Kansas,0051ba,e8000d,401819885,2025-12-07,basketball,2
-North Carolina,7bafd4,13294b,401817268,2025-12-07,basketball,2
-St John's,d10000,101010,401826916,2025-12-07,basketball,2
-Texas Tech,da291c,000000,401819902,2025-12-07,basketball,2
-Arkansas,a32136,ffffff,401826791,2025-12-06,basketball,2
-Duke,00539b,ffffff,401817235,2025-12-06,basketball,2
-Georgia,ba0c2f,2c2a29,401777351,2025-12-06,football,1
-Gonzaga,041e42,c8102e,401824034,2025-12-06,basketball,2
-Iowa State,ae192d,ffc72a,401819877,2025-12-06,basketball,2
-James Madison,450084,cbb677,401777352,2025-12-06,football,1
-Louisville,c9001f,ffffff,401817246,2025-12-06,basketball,2
-Michigan,00274c,ffcb05,401825400,2025-12-06,basketball,2
-Texas Tech,da291c,000000,401777327,2025-12-06,football,1
-Tulane,006747,418fde,401777324,2025-12-06,football,1
-UConn,0c2340,a2aaad,401812792,2025-12-06,basketball,2
-Washington,33006f,e8d3a2,401825402,2025-12-06,basketball,2
