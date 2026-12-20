@@ -1,4 +1,35 @@
 team,color,color2,id,date,sport,j
+Miami,f47423,035131,401874298,2026-12-20,football,1
+Ole Miss,13294b,cf142b,401918964,2026-12-20,basketball,2
+San Diego St,a6192e,000000,401921677,2026-12-20,basketball,2
+St John's,d10000,101010,401920466,2026-12-20,basketball,2
+Utah State,0f2439,ffffff,401925870,2026-12-20,basketball,2
+Arizona,cc0033,003366,401909747,2026-12-19,basketball,2
+BYU,0047ba,002e5d,401874295,2026-12-19,football,1
+Iowa,231f20,fcd116,401874296,2026-12-19,football,1
+Kansas,0051ba,e8000d,401909793,2026-12-19,basketball,2
+LSU,461d76,fdd023,401920419,2026-12-19,basketball,2
+Michigan St,173f35,ffffff,401921675,2026-12-19,basketball,2
+Texas,af5c37,ffffff,401874297,2026-12-19,football,1
+UCLA,2774ae,f2a900,401924862,2026-12-19,basketball,2
+USC,9d2235,ffc72c,401920883,2026-12-19,basketball,2
+West Virginia,eaaa00,002855,401909735,2026-12-19,basketball,2
+Alabama,9e1b32,ffffff,401874406,2026-12-18,football,1
+Duke,00539b,ffffff,401909691,2026-12-18,basketball,2
+Florida,0021a5,fa4616,401911353,2026-12-18,basketball,2
+Indiana,970310,ffffff,401916294,2026-12-18,basketball,2
+Nebraska,e31937,ffffff,401920927,2026-12-18,basketball,2
+Texas A&M,500000,ffffff,401920813,2026-12-18,basketball,2
+Vanderbilt,000000,cfae70,401921828,2026-12-18,basketball,2
+Miami,f47423,035131,401921725,2026-12-17,basketball,2
+Tennessee,ff8200,ffffff,401906857,2026-12-17,basketball,2
+Texas,af5c37,ffffff,401906873,2026-12-17,basketball,2
+West Virginia,eaaa00,002855,401921770,2026-12-17,basketball,2
+BYU,0047ba,002e5d,401921744,2026-12-16,basketball,2
+Duke,00539b,ffffff,401909570,2026-12-16,basketball,2
+Ole Miss,13294b,cf142b,401920754,2026-12-16,basketball,2
+Texas Tech,da291c,000000,401921137,2026-12-16,basketball,2
+UConn,0c2340,a2aaad,401920689,2026-12-16,basketball,2
 Nebraska,e31937,ffffff,401921690,2026-12-13,basketball,2
 UConn,0c2340,a2aaad,401909792,2026-12-13,basketball,2
 Utah State,0f2439,ffffff,401925714,2026-12-13,basketball,2
@@ -2269,37 +2300,3 @@ North Carolina,7bafd4,13294b,401809307,2025-12-20,basketball,2
 Ole Miss,13294b,cf142b,401779842,2025-12-20,football,1
 Purdue,ceb888,000000,401823482,2025-12-20,basketball,2
 Virginia,232d4b,f84c1e,401817514,2025-12-20,basketball,2
-Georgia,ba0c2f,2c2a29,401826775,2025-12-19,basketball,2
-Alabama,9e1b32,ffffff,401812267,2025-12-18,basketball,2
-Gonzaga,041e42,c8102e,401824035,2025-12-18,basketball,2
-Vanderbilt,000000,cfae70,401826799,2025-12-18,basketball,2
-Arizona,cc0033,003366,401823529,2025-12-17,basketball,2
-Arkansas,a32136,ffffff,401823497,2025-12-17,basketball,2
-BYU,0047ba,002e5d,401819839,2025-12-17,basketball,2
-Florida,0021a5,fa4616,401812387,2025-12-17,basketball,2
-Kansas,0051ba,e8000d,401819886,2025-12-17,basketball,2
-North Carolina,7bafd4,13294b,401817270,2025-12-17,basketball,2
-St John's,d10000,101010,401822869,2025-12-17,basketball,2
-Tennessee,ff8200,ffffff,401817248,2025-12-17,basketball,2
-Texas Tech,da291c,000000,401819903,2025-12-17,basketball,2
-UConn,0c2340,a2aaad,401822868,2025-12-17,basketball,2
-Duke,00539b,ffffff,401817236,2025-12-16,basketball,2
-Michigan St,173f35,ffffff,401823472,2025-12-16,basketball,2
-Arizona,cc0033,003366,401812266,2025-12-14,basketball,2
-BYU,0047ba,002e5d,401819838,2025-12-14,basketball,2
-Gonzaga,041e42,c8102e,401813763,2025-12-14,basketball,2
-Iowa State,ae192d,ffc72a,401819879,2025-12-14,basketball,2
-Michigan,00274c,ffcb05,401825408,2025-12-14,basketball,2
-Arkansas,a32136,ffffff,401826789,2025-12-13,basketball,2
-Auburn,002b5c,f26522,401823481,2025-12-13,basketball,2
-Florida,0021a5,fa4616,401817151,2025-12-13,basketball,2
-Houston,c8102e,ffffff,401808901,2025-12-13,basketball,2
-Kansas,0051ba,e8000d,401817259,2025-12-13,basketball,2
-Louisville,c9001f,ffffff,401817247,2025-12-13,basketball,2
-Michigan St,173f35,ffffff,401825409,2025-12-13,basketball,2
-Nebraska,e31937,ffffff,401825407,2025-12-13,basketball,2
-North Carolina,7bafd4,13294b,401817269,2025-12-13,basketball,2
-Purdue,ceb888,000000,401823028,2025-12-13,basketball,2
-St John's,d10000,101010,401824309,2025-12-13,basketball,2
-UConn,0c2340,a2aaad,401812794,2025-12-13,basketball,2
-Vanderbilt,000000,cfae70,401824940,2025-12-13,basketball,2
